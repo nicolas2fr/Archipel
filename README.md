@@ -12,7 +12,7 @@ L’objectif est de documenter ce qui échappe aux récits dominants et de const
 
 Archipel est organisé en plusieurs dépôts complémentaires :
 
-- [`archipel-handbook`](https://github.com/nicolas2fr/archipel-handbook)  
+- [`archipel-handbook`](https://github.com/nicolas2fr/Archipel/archipel-handbook)  
 Règles, protocoles, gouvernance, citoyenneté
 
 - [`archipel-editions`](https://github.com/nicolas2fr/archipel-editions)  
