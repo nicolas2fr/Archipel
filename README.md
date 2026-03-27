@@ -12,20 +12,22 @@ L’objectif est de documenter ce qui échappe aux récits dominants et de const
 
 Archipel est organisé en plusieurs dépôts complémentaires :
 
-- [`archipel-handbook`](https://github.com/nicolas2fr/Archipel/archipel-handbook)  
+- [`archipel-handbook`] 
 Règles, protocoles, gouvernance, citoyenneté
 
-- [`archipel-editions`](https://github.com/nicolas2fr/archipel-editions)  
+- [`archipel-editions`]  
 Livres, catalogue, projets éditoriaux
 
-- [`archipel-ambassade`](https://github.com/nicolas2fr/archipel-ambassade)  
+- [`archipel-ambassade`]  
 Ouverture et activation des ambassades
 
-- [`archipel-atlas`](https://github.com/nicolas2fr/archipel-atlas)  
+- [`archipel-atlas`] 
 Cartographies et territoires
 
-- [`archipel-citoyennete`](https://github.com/nicolas2fr/archipel-citoyennete)  
+- [`archipel-citoyennete`]  
 Admission, rôles, droits et devoirs
+
+Dossier en cours de fnalisation 
 
 ---
 
