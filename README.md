@@ -56,3 +56,4 @@ C’est une manière de :
 **Nicolas Bermond**  
 Éditions des Îles Bermond  
 📍 Marseille  nicolas@coke.fr
+<3 https://nicolas-bermond.com
